@@ -1,0 +1,16 @@
+name: Bug
+description: Report a reproducible problem
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Steps to reproduce and observed behavior
+      description: Omit credentials and personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected outcome
+    validations:
+      required: true

@@ -1,0 +1,16 @@
+name: Feature
+description: Propose an improvement
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Use case and suggested change
+      description: Omit credentials and personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected outcome
+    validations:
+      required: true

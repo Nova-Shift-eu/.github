@@ -1,0 +1,1 @@
+# Support\nFor project support, contact nova.shift.wk@gmail.com with the affected URL and browser. Omit customer records, credentials and tokens.\n
